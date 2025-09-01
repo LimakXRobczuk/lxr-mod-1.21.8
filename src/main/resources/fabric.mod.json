@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "lxrmod",
+	"version": "${version}",
+	"name": "LXR mod",
+	"description": "I'm learning modding in fabric minecraft",
+	"authors": [
+		"Limak X. Robczuk"
+	],
+	"contact": {
+		"homepage": "mailto:LimakXRobczuk@gmail.com",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/lxrmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"pl.limakxrobczuk.mod.LXRMod"
+		],
+		"fabric-datagen": [
+			"pl.limakxrobczuk.mod.LXRModDataGenerator"
+		],
+      "client": ["pl.limakxrobczuk.mod.LXRModClient"]
+	},
+	"mixins": [
+		"lxrmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
